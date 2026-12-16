@@ -10,9 +10,9 @@ window.WEDDING_DATA = {
     brideFull: "Fathima Hiba C",
     groomFull: "Mohammed Lishan",
     brideParents:
-      "Fathima Hiba C — D/o Mr. Sheik Mohamed & Mrs. Sajna\nGrand d/o Late Cheppuly Mohammed & Late TP Mohamed\nCheppuly House, First Mile, Gudalur",
+      "D/o Mr. Sheik Mohamed & Mrs. Sajna\nGrand d/o Late Cheppuly Mohammed & Late TP Mohamed\nCheppuly House, First Mile, Gudalur",
     groomParents:
-      "Mohammed Lishan — S/o Mr. Lukman Ponneth & Mrs. Fousiya Kappurath\nGrand s/o Late Ponneth Koyamutty Haji & Kappurath Kuttyrayin Haji\nPonneth House, Malappuram",
+      "S/o Mr. Lukman Ponneth & Mrs. Fousiya Kappurath\nGrand s/o Late Ponneth Koyamutty Haji & Kappurath Kuttyrayin Haji\nPonneth House, Malappuram",
     familiesLine: "With love, the Cheppuly & Ponneth families",
     hashtag: "#HibaWedsLishan",
     monogram: "H · L",
@@ -21,7 +21,7 @@ window.WEDDING_DATA = {
   wedding: {
     dateISO: "2027-01-03T18:00:00+05:30",
     dateLabel: "Sunday, 3rd January 2027",
-    timeLabel: "Nikkah at 6:00 PM · Rajab",
+    timeLabel: "At 6:00 PM · Nikkah at 6:30 PM",
   },
 
   venue: {
@@ -33,7 +33,7 @@ window.WEDDING_DATA = {
 
   verse: {
     arabic: "بِسْمِ ٱللَّهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ",
-    text: "Together with their families, you are cordially invited to the Nikkah of Fathima Hiba C and Mohammed Lishan — a quiet beginning, blessed into forever.",
+    text: "Together with their families, you are cordially invited to the Nikkah of",
   },
 
   events: [
@@ -44,17 +44,17 @@ window.WEDDING_DATA = {
       dayLabel: "Sunday",
       dayNum: "3",
       monthLabel: "January 2027",
-      time: "Nikkah at 6:00 PM",
+      time: "6:00 PM · Nikkah at 6:30 PM",
       venue: "Malabar Marina Convention Centre, Kozhikode",
       note: "A gentle ceremony of vows, prayer, and celebration — in the blessed month of Rajab.",
     },
   ],
 
   program: [
-    { name: "Guest Arrival", time: "5:30 PM" },
-    { name: "Nikkah Ceremony", time: "6:00 PM" },
-    { name: "Dua & Blessings", time: "6:45 PM" },
-    { name: "Dinner & Celebration", time: "7:30 PM" },
+    { name: "Guest Arrival", time: "6:00 PM" },
+    { name: "Maghrib Prayer", time: "6:10 PM" },
+    { name: "Nikkah Ceremony", time: "6:30 PM" },
+    { name: "Dua & Dinner", time: "7:15 PM" },
   ],
 
   sections: {
@@ -62,6 +62,8 @@ window.WEDDING_DATA = {
     venue: true,
     countdown: true,
   },
+
+  bgm: "./editable/assets/bgm.mp3",
 
   images: {
     couple: "./editable/assets/layer-couple.png",
